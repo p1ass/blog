@@ -9,14 +9,14 @@ importers:
   .:
     dependencies:
       '@formkit/tempo':
-        specifier: ^1.3.0
-        version: 1.3.0
+        specifier: ^1.6.0
+        version: 1.6.0
       hono:
-        specifier: ^4.13.19
-        version: 4.13.19
+        specifier: ^4.13.23
+        version: 4.13.23
       honox:
         specifier: 0.1.63
-        version: 0.1.63(hono@4.13.19)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
+        version: 0.1.63(hono@4.13.23)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
       rehype-mermaid:
         specifier: ^3.0.0
         version: 3.0.0(playwright@1.65.1)(supports-color@10.2.2)
@@ -35,10 +35,10 @@ importers:
         version: 5.20261120.1
       '@hono/vite-cloudflare-pages':
         specifier: ^0.4.3
-        version: 0.4.3(hono@4.13.19)
+        version: 0.4.3(hono@4.13.23)
       '@hono/vite-ssg':
         specifier: 0.3.3
-        version: 0.3.3(hono@4.13.19)
+        version: 0.3.3(hono@4.13.23)
       '@mdx-js/mdx':
         specifier: ^3.1.1
         version: 3.1.1(supports-color@10.2.2)
@@ -585,8 +585,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@formkit/tempo@1.3.0':
-    resolution: {integrity: sha512-1Eeo4T3Tvvdq9j8viIRsk1ihr0HVx0IKiiP8s3ZsSHUFP+aZLYF8et18bVLClU5T2KhORPrr9aJkgNC/u10I2g==}
+  '@formkit/tempo@1.6.0':
+    resolution: {integrity: sha512-IoOPL8scO8bozUZNhhOsKgJN1tnN8es+JmF5ieR2YMqtqQyBWXocjxMo1ZyE2OmspULbUIxqNnmW3c2LSXdSOg==}
 
   '@fortawesome/fontawesome-free@6.5.2':
     resolution: {integrity: sha512-hRILoInAx8GNT5IMkrtIt9blOdrqHOnPBH+k70aWUAqPZPgopb9G5EQJFpaBx/S8zp2fC+mPW349Bziuk1o28Q==}
@@ -2633,8 +2633,8 @@ packages:
     resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
     engines: {node: '>=12.0.0'}
 
-  hono@4.13.19:
-    resolution: {integrity: sha512-KmXvQAXwcAHV+muzbIwoJ23niEB5nMoDVr9WcRkU8mvjUECm/1+7v4Jgp7P7a+H6MLFrh+vXrGonGrGS+RQfkA==}
+  hono@4.13.23:
+    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.63:
@@ -4930,30 +4930,30 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@formkit/tempo@1.3.0': {}
+  '@formkit/tempo@1.6.0': {}
 
   '@fortawesome/fontawesome-free@6.5.2': {}
 
-  '@hono/node-server@1.19.17(hono@4.13.19)':
+  '@hono/node-server@1.19.17(hono@4.13.23)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.23
 
-  '@hono/vite-cloudflare-pages@0.4.3(hono@4.13.19)':
+  '@hono/vite-cloudflare-pages@0.4.3(hono@4.13.23)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.23
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.19)(miniflare@4.20260124.0)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.23)(miniflare@4.20260124.0)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.19)
-      hono: 4.13.19
+      '@hono/node-server': 1.19.17(hono@4.13.23)
+      hono: 4.13.23
       minimatch: 9.0.5
     optionalDependencies:
       miniflare: 4.20260124.0
       wrangler: 4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))
 
-  '@hono/vite-ssg@0.3.3(hono@4.13.19)':
+  '@hono/vite-ssg@0.3.3(hono@4.13.23)':
     dependencies:
-      hono: 4.13.19
+      hono: 4.13.23
 
   '@iconify/types@2.0.0': {}
 
@@ -7112,16 +7112,16 @@ snapshots:
 
   highlight.js@11.11.1: {}
 
-  hono@4.13.19: {}
+  hono@4.13.23: {}
 
-  honox@0.1.63(hono@4.13.19)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))):
+  honox@0.1.63(hono@4.13.23)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0(supports-color@10.2.2)
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.19)(miniflare@4.20260124.0)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
-      hono: 4.13.19
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.23)(miniflare@4.20260124.0)(wrangler@4.165.0(@cloudflare/workers-types@5.20261120.1)(vitest@5.1.1(vite@8.3.8(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
+      hono: 4.13.23
       jsonc-parser: 3.3.1
       precinct: 12.2.0(supports-color@10.2.2)
     optionalDependencies:
