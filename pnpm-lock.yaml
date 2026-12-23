@@ -12,11 +12,11 @@ importers:
         specifier: ^1.6.0
         version: 1.6.0
       hono:
-        specifier: ^4.13.23
-        version: 4.13.23
+        specifier: ^4.13.26
+        version: 4.13.26
       honox:
         specifier: 0.1.63
-        version: 0.1.63(hono@4.13.23)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
+        version: 0.1.63(hono@4.13.26)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
       rehype-mermaid:
         specifier: ^3.0.0
         version: 3.0.0(playwright@1.65.1)
@@ -35,10 +35,10 @@ importers:
         version: 5.20261127.1
       '@hono/vite-cloudflare-pages':
         specifier: ^0.4.3
-        version: 0.4.3(hono@4.13.23)
+        version: 0.4.3(hono@4.13.26)
       '@hono/vite-ssg':
         specifier: 0.3.3
-        version: 0.3.3(hono@4.13.23)
+        version: 0.3.3(hono@4.13.26)
       '@mdx-js/mdx':
         specifier: ^3.1.1
         version: 3.1.1(supports-color@10.2.2)
@@ -2658,8 +2658,8 @@ packages:
     resolution: {integrity: sha512-Xwwo44whKBVCYoliBQwaPvtd/2tYFkRQtXDWj1nackaV2JPXx3L0+Jvd8/qCJ2p+ML0/XVkJ2q+Mr+UVdpJK5w==}
     engines: {node: '>=12.0.0'}
 
-  hono@4.13.23:
-    resolution: {integrity: sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg==}
+  hono@4.13.26:
+    resolution: {integrity: sha512-VHFrQfA69ha3J0bpxZ0P0GgoKVv6vMH6kmhYC5jmWfRrDt3z5GspR7UrCSyDAc63reI9VvsfdWvPUXjzNU3xYQ==}
     engines: {node: '>=16.9.0'}
 
   honox@0.1.63:
@@ -4867,26 +4867,26 @@ snapshots:
 
   '@fortawesome/fontawesome-free@6.5.2': {}
 
-  '@hono/node-server@1.19.17(hono@4.13.23)':
+  '@hono/node-server@1.19.17(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
-  '@hono/vite-cloudflare-pages@0.4.3(hono@4.13.23)':
+  '@hono/vite-cloudflare-pages@0.4.3(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
-  '@hono/vite-dev-server@0.25.3(hono@4.13.23)(miniflare@4.20260124.0)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))':
+  '@hono/vite-dev-server@0.25.3(hono@4.13.26)(miniflare@4.20260124.0)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.23)
-      hono: 4.13.23
+      '@hono/node-server': 1.19.17(hono@4.13.26)
+      hono: 4.13.26
       minimatch: 9.0.5
     optionalDependencies:
       miniflare: 4.20260124.0
       wrangler: 4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))
 
-  '@hono/vite-ssg@0.3.3(hono@4.13.23)':
+  '@hono/vite-ssg@0.3.3(hono@4.13.26)':
     dependencies:
-      hono: 4.13.23
+      hono: 4.13.26
 
   '@iconify/types@2.0.0': {}
 
@@ -7111,16 +7111,16 @@ snapshots:
 
   highlight.js@11.11.1: {}
 
-  hono@4.13.23: {}
+  hono@4.13.26: {}
 
-  honox@0.1.63(hono@4.13.23)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))):
+  honox@0.1.63(hono@4.13.26)(miniflare@4.20260124.0)(supports-color@10.2.2)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1)))):
     dependencies:
       '@babel/generator': 7.29.1
       '@babel/parser': 7.29.3
       '@babel/traverse': 7.29.0(supports-color@10.2.2)
       '@babel/types': 7.29.0
-      '@hono/vite-dev-server': 0.25.3(hono@4.13.23)(miniflare@4.20260124.0)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
-      hono: 4.13.23
+      '@hono/vite-dev-server': 0.25.3(hono@4.13.26)(miniflare@4.20260124.0)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))
+      hono: 4.13.26
       jsonc-parser: 3.3.1
       precinct: 12.2.0(supports-color@10.2.2)
     optionalDependencies:
