@@ -69,6 +69,11 @@
     "description": "ISUCON 12 の予選に参加し、35642 点・7 位で本選に行くことができました",
     "image": "https://blog.p1ass.com/posts/isucon12/og.png"
   },
+  "https://blog.p1ass.com/posts/isucon2026/": {
+    "title": "ISUCON2026 で Agent のハーネスを作って 6 位になりました (449,294 点) - ぷらすのブログ",
+    "description": "ISUCON2026 にチーム「釜中の鯖」で参加し、449,294 点で 6 位でした。この記事では Agent に改善を回させるために作ったハーネスの構成と、競技中にスコアを大きく伸ばした改善を紹介します。",
+    "image": "https://blog.p1ass.com/posts/isucon2026/ogp.png"
+  },
   "https://blog.p1ass.com/posts/job-hunting-2021/": {
     "title": "21卒 Web系ソフトウェアエンジニア職で新卒就活したので結果をまとめる - ぷらすのブログ",
     "description": "本記事では私が21卒Web系のソフトウェアエンジニア職で新卒就活をした結果やその過程で得た知見などを公開したいと思います。勿論NDAがある内容は公開できないですが、私の経験が後世の役に立てば幸いです。",
@@ -228,11 +233,6 @@
     "title": "Function calling | OpenAI API",
     "description": "Learn how function calling enables large language models to connect to external data and systems.",
     "image": "https://developers.openai.com/og/api/docs/guides/function-calling.png"
-  },
-  "https://developers.openai.com/api/docs/guides/tools-tool-search": {
-    "title": "Tool search | OpenAI API",
-    "description": "Use tool search to defer large tool surfaces, group related tools with namespaces, and load only the relevant functions at runtime.",
-    "image": "https://developers.openai.com/og/api/docs/guides/tools-tool-search.png"
   },
   "https://docs.anthropic.com/ja/docs/claude-code/github-actions": {
     "title": "Claude Code GitHub Actions - Claude Code Docs",
@@ -779,6 +779,11 @@
     "description": "2022.7.24 15:11 競技環境の操作・削除について追記しました ---- ISUCON12 本選出場者を発表いたします。 今回のオンライン予選は698チーム、1657名の方にご参加いただきました。 本選への出場枠についておさらいです。 ISUCON12 予選レギュレーションにおいて、オンライン",
     "image": "https://livedoor.blogimg.jp/isucon/imgs/e/5/e579ca2d-s.png"
   },
+  "https://isucon.net/archives/isucon2026-teams.html": {
+    "title": "ISUCON2026 参加チームとメンバーリスト : ISUCON公式Blog",
+    "description": "ISUCON2026には、856チーム、1596名の方にご参加いただきました。参加された皆さまをご紹介します。 ISUCON2026 開催概要 2026年10月31日(土) 開催 参加チーム数 856組（学生 83組） 参加者合計 1596",
+    "image": "https://isucon.net/images/site/top-ogp.jpg"
+  },
   "https://kazurof.github.io/GoogleJavaStyle-ja/": {
     "title": "Google Java Style Guide (非公式和訳)",
     "description": "本文書はGoogleのJavaコーディング規約である Google Java Style Guide の非公式和訳です。",
@@ -909,11 +914,6 @@
     "description": "",
     "image": null
   },
-  "https://platform.claude.com/docs/en/agents-and-tools/tool-use/handle-tool-calls": {
-    "title": "Handle tool calls",
-    "description": "Parse tool_use blocks, format tool_result responses, and handle errors with is_error.",
-    "image": "/ogp/7a72961103a9963b.png"
-  },
   "https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use": {
     "title": "Strict tool use",
     "description": "Enforce JSON Schema compliance on Claude's tool inputs with grammar-constrained sampling.",
@@ -1024,11 +1024,6 @@
     "description": "Discover how Anthropic approaches the development of reliable AI agents. Learn about our research on agent capabilities, safety considerations, and technical framework for building trustworthy AI.",
     "image": "https://cdn.sanity.io/images/4zrzovbb/website/76b5733c669f0dfb9c7aa7fc512a495867cf12e6-2400x1260.png"
   },
-  "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents": {
-    "title": "Effective context engineering for AI agents",
-    "description": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
-    "image": "https://www-cdn.anthropic.com/images/4zrzovbb/website/ea2bf01aa874d7ab776453e97dfeed5d2bf5a116-2400x1260.png"
-  },
   "https://www.anthropic.com/engineering/writing-tools-for-agents": {
     "title": "Writing effective tools for AI agents—using AI agents",
     "description": "Writing effective tools for AI agents—using AI agents",
@@ -1058,6 +1053,11 @@
     "title": "The Java and Kotlin IDE for You and Your Agents",
     "description": "IntelliJ IDEA, a JetBrains IDE, brings AI agents and professional Java and Kotlin development together, helping you build faster and ship with confidence.",
     "image": "https://resources.jetbrains.com/storage/products/intellij-idea/img/meta/preview.png"
+  },
+  "https://www.nikkei.com/article/DGXZQOGR22AH40S6A520C2000000/": {
+    "title": "欧州にはや熱波到来、ロンドンでは104年ぶり記録更新 ヒートドームが猛威 - 日本経済新聞",
+    "description": "【ロンドン=福岡幸太郎】欧州は今年初の熱波の影響で、5月としては異例の暑さに見舞われている。英ロンドンでは25日、気温が34度を超え、5月の最高気温の記録を104年ぶりに更新した。気候変動に伴い熱波が起きる頻度は年々高まっている。欧州上空に広がる発達した高気圧が今回の熱波を招いた。高気圧の中では、空気が下降して圧縮されて温度が上昇する。さらに、南から暖かい空気が欧州に流れ込んだ。暖かい空気を高",
+    "image": "https://article-image-ix.nikkei.com/https%3A%2F%2Fimgix-proxy.n8s.jp%2FDSXZQO3072272025052026000000-2.jpg?auto=compress&bg=FFFF&crop=focalpoint&fit=crop&fm=jpg&fp-x=0.66&fp-y=0.38&h=630&w=1200&s=f0f4052e2af1f2661da2325cebc55805"
   },
   "https://www.nintendo.co.jp/ring/": {
     "title": "リングフィット アドベンチャー | Nintendo Switch | 任天堂",
