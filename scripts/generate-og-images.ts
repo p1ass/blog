@@ -295,6 +295,7 @@ function card(
       flexDirection: 'column',
       width: `${width}px`,
       height: `${height}px`,
+      boxSizing: 'border-box',
       padding: `${padding}px`,
       backgroundColor: light.surface,
       borderBottom: `16px solid ${light.accent}`,
