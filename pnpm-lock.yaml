@@ -555,8 +555,8 @@ packages:
     resolution: {integrity: sha512-hRILoInAx8GNT5IMkrtIt9blOdrqHOnPBH+k70aWUAqPZPgopb9G5EQJFpaBx/S8zp2fC+mPW349Bziuk1o28Q==}
     engines: {node: '>=6'}
 
-  '@hono/node-server@1.19.17':
-    resolution: {integrity: sha512-dSneS5qhiauZWGDCeK4o695Xd9nUNjviSZCMQrj10eetr8Uln1ucn6bbphOM6UynAMMtNIzZNSpL9vnASJwrPQ==}
+  '@hono/node-server@1.19.20':
+    resolution: {integrity: sha512-b9Pd/OQ0/jmr0G1ai8plJ2DIYopm+7sKq6c5SVw7prr70dTObLso9lPIstkZuz3FXT4U4bD82bYY6/pwfIUsng==}
     engines: {node: '>=18.14.1'}
     peerDependencies:
       hono: ^4
@@ -4867,7 +4867,7 @@ snapshots:
 
   '@fortawesome/fontawesome-free@6.5.2': {}
 
-  '@hono/node-server@1.19.17(hono@4.13.23)':
+  '@hono/node-server@1.19.20(hono@4.13.23)':
     dependencies:
       hono: 4.13.23
 
@@ -4877,7 +4877,7 @@ snapshots:
 
   '@hono/vite-dev-server@0.25.3(hono@4.13.23)(miniflare@4.20260124.0)(wrangler@4.168.0(@cloudflare/workers-types@5.20261127.1)(vitest@5.1.2(vite@8.4.0(esbuild@0.28.2)(terser@5.30.0)(yaml@2.9.1))))':
     dependencies:
-      '@hono/node-server': 1.19.17(hono@4.13.23)
+      '@hono/node-server': 1.19.20(hono@4.13.23)
       hono: 4.13.23
       minimatch: 9.0.5
     optionalDependencies:
